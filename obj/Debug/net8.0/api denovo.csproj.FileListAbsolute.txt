@@ -1,0 +1,32 @@
+C:\Users\452025624\Documents\api denovo\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\452025624\Documents\api denovo\bin\Debug\net8.0\appsettings.json
+C:\Users\452025624\Documents\api denovo\bin\Debug\net8.0\api denovo.exe
+C:\Users\452025624\Documents\api denovo\bin\Debug\net8.0\api denovo.deps.json
+C:\Users\452025624\Documents\api denovo\bin\Debug\net8.0\api denovo.runtimeconfig.json
+C:\Users\452025624\Documents\api denovo\bin\Debug\net8.0\api denovo.dll
+C:\Users\452025624\Documents\api denovo\bin\Debug\net8.0\api denovo.pdb
+C:\Users\452025624\Documents\api denovo\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\452025624\Documents\api denovo\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\452025624\Documents\api denovo\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\452025624\Documents\api denovo\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\api denovo.csproj.AssemblyReference.cache
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\api denovo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\api denovo.AssemblyInfoInputs.cache
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\api denovo.AssemblyInfo.cs
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\api denovo.csproj.CoreCompileInputs.cache
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\api denovo.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\api denovo.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\staticwebassets\msbuild.api denovo.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\staticwebassets\msbuild.build.api denovo.props
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.api denovo.props
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.api denovo.props
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\scopedcss\bundle\api denovo.styles.css
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\api denovo.csproj.Up2Date
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\api denovo.dll
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\refint\api denovo.dll
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\api denovo.pdb
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\api denovo.genruntimeconfig.cache
+C:\Users\452025624\Documents\api denovo\obj\Debug\net8.0\ref\api denovo.dll
